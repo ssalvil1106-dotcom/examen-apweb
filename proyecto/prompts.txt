@@ -1,0 +1,61 @@
+PROMPTS UTILIZADOS - Examen Aplicaciones Web (Carnaval de Cádiz)
+Alumno: Sergio Salas
+IA utilizada: Claude (Anthropic)
+Enlace a la conversación de la IA:
+
+==================================================
+PROMPT 1: reglas y estructura
+==================================================
+Vamos a hacer paso a paso una web sobre el Carnaval de Cádiz para un examen de Aplicaciones Web de 2.º SMR. Solo HTML5 y CSS3 básicos, sin JavaScript ni frameworks ni estilos en línea. Todo el código HTML y CSS debe llevar comentarios en español sencillo que expliquen cada sección y cada regla clave, sin comentar lo obvio. Cada vez que cambies un archivo, dame el archivo completo. Hay partes que escribiré yo y te las pasaré para que las revises.
+
+Estructura de carpetas: proyecto/ con index.html, agrupaciones.html, css/estilos.css, img/Gran_Teatro_Falla.jpg y prompts.txt. Rutas relativas. Todavía no escribas código.
+
+==================================================
+PROMPT 2: esqueleto de index.html
+==================================================
+Escribe el index.html con la plantilla básica enlazando css/estilos.css. Estructura: header con mi nombre "Sergio Salas" y el título "Carnaval de Cádiz"; nav a la izquierda con 4 enlaces: Carnaval Cádiz (https://carnavaldecadiz.com), Google (https://www.google.com), Mi Google Drive (https://drive.google.com/drive/folders/1lHC6L1Vx3kMHvCocOIc6mAJjWXSI-dgJ?usp=drive_link, target="_blank") y Agrupaciones (agrupaciones.html); un main con tres cajas vacías (article) alineadas horizontalmente, cada una con su footer de caja; y un footer final de la página con el texto "© 2026 Sergio Salas - Carnaval de Cádiz". El nav y el main deben quedar uno al lado del otro: menú a la izquierda y las tres cajas a su derecha.
+
+==================================================
+PROMPT 3: contenido de las cajas
+==================================================
+Rellena las cajas 1 y 2 del main. Caja 1: h2 "Caja Izquierda", tres párrafos sobre el origen e historia del Carnaval de Cádiz, y pie "Pie de caja 1". Caja 2: h2 "Caja Centro", imagen img/Gran_Teatro_Falla.jpg con alt, y pie "Gran Teatro Falla". En la Caja 3 pon solo el h2 "Tablas" y el pie "Pie de caja 3": la tabla la escribiré yo. Dame el index.html completo.
+
+==================================================
+PROMPT 4: tabla (escrita por mí)
+==================================================
+Esta es la tabla que he escrito yo para la Caja 3 (te la pego justo debajo de este mensaje). Revísala: dime si hay errores (etiquetas sin cerrar, scope, colspan="5") y añade comentarios en español sencillo explicando cada parte. Colócala en la Caja 3 y dame el index.html completo.
+
+==================================================
+PROMPT 5: CSS general, cabecera y pie fijos
+==================================================
+Crea css/estilos.css con tema oscuro: box-sizing border-box; body con fuente Arial, fondo #121212, texto #eeeeee, margin 0 y padding arriba y abajo para que el contenido no quede tapado; header con position fixed arriba, ancho 100%, fondo #4a1a6b y texto blanco; y footer final con position fixed abajo, ancho 100%, texto centrado en negro y un linear-gradient(to right, #f5c518, #c98a00). Dame el archivo completo.
+
+==================================================
+PROMPT 6: menú izquierdo
+==================================================
+Añade al CSS el menú lateral izquierdo: nav en columna a la izquierda, con fondo #2d1042, enlaces en vertical, blancos, sin subrayado, con padding, y un efecto :hover bien visible (fondo #f5c518 y texto negro). El menú y las 3 cajas deben quedar en la misma fila, el menú a la izquierda, y el contenido no debe quedar tapado por la cabecera ni por el pie fijos. Dame el estilos.css completo.
+
+==================================================
+PROMPT 7: las 3 cajas
+==================================================
+Añade al CSS la distribución del main con Flexbox: tres cajas alineadas horizontalmente con gap, fondo #1e1e1e, texto claro, borde 2px #7b3fa0, padding y su pie de caja con fondo #f5c518 y texto negro, siempre abajo de la caja. La imagen de la Caja 2 debe estar centrada y con max-width 100% y height auto para no deformarse. Dame el estilos.css completo.
+
+==================================================
+PROMPT 8: CSS de la tabla (escrito por mí)
+==================================================
+Este es el CSS de la tabla que he escrito yo (te lo pego justo debajo de este mensaje). Revísalo: comprueba que se vea bien en fondo oscuro (texto legible, buen contraste), que la primera columna esté destacada y que la fila combinada se distinga. Añade comentarios en español sencillo, intégralo en el CSS y dame el estilos.css completo.
+
+==================================================
+PROMPT 9: responsive (escrito por mí)
+==================================================
+Esta es la media query que he escrito yo para móviles, hasta 768px (te la pego justo debajo de este mensaje). Revísala: las 3 cajas deben quedar en una columna y el menú no debe romper nada. Corrígela si hace falta, añade comentarios en español sencillo, intégrala al final del CSS y dame el estilos.css completo.
+
+==================================================
+PROMPT 10: segunda página
+==================================================
+Crea agrupaciones.html con la misma estética: mismo header fijo con mi nombre, mismo menú, mismo footer, enlazando css/estilos.css. En el main, un único article con un h2 y una lista de los 4 tipos de agrupaciones del Carnaval de Cádiz (coros, comparsas, chirigotas, cuartetos) con una frase cada uno, y un enlace "Volver al inicio" a index.html. Con comentarios.
+
+==================================================
+PROMPT 11: repaso
+==================================================
+Revisa index.html, agrupaciones.html y estilos.css: enlaces rotos, rutas relativas, mayúsculas en nombres de archivo que no coincidan, header y footer realmente fijos sin tapar el contenido, colspan="5" correcto, contraste suficiente en el tema oscuro, que todas las secciones y reglas clave estén comentadas y que funcione en GitHub Pages. Si hay algo que corregir, dame el archivo completo.
